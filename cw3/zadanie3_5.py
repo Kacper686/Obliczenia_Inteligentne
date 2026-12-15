@@ -31,7 +31,7 @@ RANDOM_STATE = 42
 # WCZYTANIE DANYCH
 # -----------------------------------------
 
-def klasyfikacja(plik_csv=PLIK_CSV):
+def klasyfikacja(plik_csv=PLIK_CSV, rozmiar_testowy=ROZMIAR_TESTOWY, random_state=RANDOM_STATE):
 
     # Wczytanie danych z pliku CSV
     dane = pd.read_csv(plik_csv, encoding="utf-8-sig")

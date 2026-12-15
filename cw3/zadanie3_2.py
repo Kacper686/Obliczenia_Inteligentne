@@ -3,13 +3,7 @@ from PIL import Image
 from pathlib import Path
 
 
-def wytnij_probki(
-    katalog_wejsciowy,
-    katalog_wyjsciowy,
-    image_size=(1538, 2048),
-    patch_size=(128, 128),
-    step=None
-):
+def wytnij_probki(katalog_wejsciowy, katalog_wyjsciowy, image_size=(1538, 2048), patch_size=(128, 128), step=None):
     """
     Wczytuje zdjęcia JPG z podkatalogów, wycina próbki tekstury
     i zapisuje je w osobnych katalogach.

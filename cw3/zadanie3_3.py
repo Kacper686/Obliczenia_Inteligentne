@@ -115,11 +115,7 @@ def wyznacz_cechy_glcm(sciezka_obraz, poziomy=64):
 # FUNKCJA TWORZĄCA ZBIÓR DANYCH I PLIK CSV
 # -----------------------------------------
 
-def utworz_zbior_danych(
-    katalog_probki="probki",
-    plik_csv="cechy_glcm.csv",
-    poziomy=64
-):
+def utworz_zbior_danych(katalog_probki="probki", plik_csv="cechy_glcm.csv", poziomy=64):
     """
     Wczytuje próbki tekstur z katalogów kategorii,
     wyznacza dla nich cechy GLCM i zapisuje
